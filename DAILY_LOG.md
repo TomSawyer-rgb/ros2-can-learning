@@ -8,4 +8,4 @@
 - 1.Done: Created ROS 2 Python package my_chassis_pkg; wrote chassis_pub (timer publisher on /chassis_status) and chassis_sub (subscriber) and ran both successfully.
 - 2.Bug fixed: typo rclpy.init(atgs=args) -> TypeError: unexpected keyword argument. Read the traceback, found line 24, fixed it and rebuilt.
 - 3.Learned: ROS 2 node skeleton (init / create node / spin / shutdown); entry_points in setup.py registers the ros2 run command; colcon build --symlink-install; add source to ~/.bashrc.
-- 4.Next: Topic vs Service vs Action examples, parameters and launch file; then push repo to GitHub ros2-can-learning.
+- 4.Next(finished): Topic vs Service vs Action examples, parameters and launch file; then push repo to GitHub ros2-can-learning.
